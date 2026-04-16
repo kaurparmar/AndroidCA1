@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AndroidCA1</string>
+    <string name="title_activity_patient_management">PatientManagement</string>
+    <string name="title_activity_patient_profile">PatientProfile</string>
+    <string name="title_activity_appointments">Appointments</string>
+    <string name="title_activity_billing">Billing</string>
+</resources>
